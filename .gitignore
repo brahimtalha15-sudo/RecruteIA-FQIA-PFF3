@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.env
+*.env
+
+# Data & PDFs — don't push real CVs
+resumes/
+*.pdf
+extracted_resumes.json
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
