@@ -48,6 +48,7 @@ See \	eam/onboarding/notion-workflow-guide.md\ for a detailed text version of th
 2. Access **your personal Notion page** (not the general board!)
 3. Follow the task workflow: To Do → In Progress → Review → Done
 
+
 ---
 
 *FQIA — Faculty of Sciences Ain Chock, Casablanca*
